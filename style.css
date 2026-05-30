@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+h1,
+h2,
+.logo {
+    font-family: 'Playfair Display', serif;
+}
+
+nav {
+    background-color: hsl(207, 100%, 15%);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    margin-right: 300px;
+
+}
+
+.logo {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+nav ul li {
+
+    color: #ffffff;
+    list-style: none;
+    /* This gets rid of those ugly default bullet points! */
+
+}
+
+nav ul li a {
+
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    padding-bottom: 2px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+
+}
+
+nav ul li a:hover {
+    color: hsl(0, 3%, 60%);
+    border-color: white;
+}
+
+header {
+   background-color: #0d1622;
+    /* A clean, very light grey background */
+    min-height: 40vh;
+    /* Tells the box to take up 70% of the screen height */
+    padding: 0 0 0 80px;
+    /* Adds inner breathing room around the edges */
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+    gap: 40px;
+    margin-top: 72px;
+    overflow: hidden; /* Cleanly clips any image corner overflows */
+}
+
+.header_content h1 {
+    font-size: 48px;
+    color: hsl(199, 72%, 35%);
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-family: 'Playfair Display', serif; /* Or your chosen heading font */
+}
+
+.header_content {
+    flex: 1;
+    max-width: 550px;
+    text-align: left;
+}
+
+.header_content p {
+    font-size: 16px;
+    color: #b0b7c3; /* Soft grey text color for that premium contrast */
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.header_image_container {
+    flex: 1; /* Takes up the other 50% of the horizontal space */
+    display: flex;
+    justify-content: center;
+    margin-right: -620px;
+}
+
+.hero_img {
+    width: 100%;
+    max-width: 600px; /* Limits how massive the image can scale */
+    height: 450px;    /* Gives it a powerful vertical presence */
+    object-fit: cover; /* Keeps the food looking perfectly proportioned */
+    border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%; /* Optional: creates an organic rounded shape if desired, or just use 10px for standard clean edges */
+    border-radius: 20px; /* Standard clean look matching your cards */
+}
+
+.header_buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn_primary {
+    background-color: #b58e4f; /* Premium gold tint matching the image buttons */
+    color: #ffffff;
+    padding: 12px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.btn_primary:hover {
+    background-color: #96733b;
+}
+
+.btn_secondary {
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    padding: 12px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.btn_secondary:hover {
+    background-color: #ffffff;
+    color: #0b1320;
+}
+
+.menu_section {
+
+    background-color: #ffffff;
+}
+
+.menu_title {
+    text-align: center;
+    color: hsl(221, 72%, 25%);
+    margin-top: 20px;
+    margin-bottom: 40px;
+    font-size: 36px;
+}
+
+.menu_grid {
+    display: grid;
+    /* Replace your 1fr 1fr 1fr line with this: */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    padding: 0 40px;
+}
+
+.menu_grid h2 {
+    color: hsl(221, 72%, 25%);
+    margin-bottom: 10px;
+    font-size: 24px;
+    text-transform: capitalize;
+    /* ensure the name is captalized*/
+}
+
+.food {
+    border-radius: 5px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+    background-color: hsl(0, 0%, 97%);
+}
+
+.food:hover {
+    background-color: #e0e0e0;
+    transform: translateY(-5px);
+    box-shadow: 0 7px 15px rgba(13, 168, 21, 0.5);
+    /*x-axis y-axis blur color*/
+    cursor: pointer;
+    border-color: hsl(222, 88%, 47%);
+}
+
+.food p {
+    margin-bottom: 15px;
+    color: hsl(0, 0%, 45%);
+    line-height: 1.5;
+}
+
+.price {
+    color: hsl(207, 100%, 15%);
+    font-weight: 700;
+    font-size: 20px;
+    margin-top: auto;
+}
+
+.picture {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: hsl(207, 100%, 15%);
+    color: #ffffff;
+    padding: 30px 40px;
+    margin-top: 60px;
+    /* Pushes the footer away from  food cards grid */
+    text-align: center;
+}
+
+.footer_content p {
+    font-size: 14px;
+    color: hsl(0, 0%, 85%);
+    /* Soft white so it doesn't look blindingly bright */
+}
+
+.footer_hours {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #6da2ff;
+    /* Highlights the hours with accent light blue */
+}
+
+@media (max-width: 768px) {
+  header {
+        flex-direction: column-reverse; /* Stacks image on top, text on bottom for mobile phones */
+        padding: 40px 20px;
+        text-align: center;
+    }
+    
+    .header_content {
+        text-align: center;
+    }
+    
+    .header_buttons {
+        justify-content: center;
+    }
+
+    .hero_img {
+        height: 300px; /* Shrinks the image frame so it fits mobile screens nicely */
+    }
+    nav {
+
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 15px;
+        /* Keeps the logo and links safe from the extreme edges of phones */
+    }
+
+    footer {
+        padding: 20px 15px;
+        /* Snugs up the padding on mobile screens */
+    }
+
+    nav ul {
+        margin-right: 0;
+        /* Drops the margin on mobile so things don't get squished */
+    }
+}
